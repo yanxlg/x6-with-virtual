@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Graph } from "@antv/x6";
-import "./index.less";
+import "./index.css";
 import data from "./data.json";
 
 import { register } from "@antv/x6-react-shape";
